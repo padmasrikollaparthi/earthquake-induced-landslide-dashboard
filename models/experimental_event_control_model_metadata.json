@@ -1,0 +1,25 @@
+{
+    "model_name": "Experimental Logistic Regression",
+    "purpose": "Historical documented-event versus candidate-control ranking",
+    "feature": [
+        "Rainfall_Previous_1d_mm"
+    ],
+    "training_observations": 136,
+    "matched_pairs": 68,
+    "validation_method": "5-fold GroupKFold by matched pair",
+    "cross_validation_mean_roc_auc": 0.7744,
+    "cross_validation_mean_balanced_accuracy": 0.6995,
+    "pairwise_ranking_accuracy_percent": 82.35,
+    "pairwise_bootstrap_95_ci_percent": [
+        73.53,
+        91.18
+    ],
+    "probability_calibrated": false,
+    "real_world_landslide_probability": false,
+    "limitations": [
+        "Candidate controls are not confirmed negative observations.",
+        "The dataset contains equal numbers of events and candidate controls.",
+        "Model scores must not be interpreted as real-world probabilities.",
+        "Not validated for future district-level landslide prediction."
+    ]
+}
